@@ -76,3 +76,9 @@ File references:
 - `config/database.yml` — database configuration
 - `.ruby-version` — Ruby version to use
 - `.env.example` — example environment variables
+
+**Quick setup (Testing)**
+
+```bash
+bundle exec rubocop
+```
