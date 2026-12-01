@@ -3,6 +3,12 @@
 
 # up_TrainRubyonRails
 
+**Image for Rubucop**
+
+[![Ruby Style Guide](https://img.shields.io/badge/code_style-rubocop-brightgreen.svg)](https://github.com/rubocop/rubocop)
+
+[![Ruby Style Guide](https://img.shields.io/badge/code_style-community-brightgreen.svg)](https://rubystyle.guide)
+
 A Rails application scaffold generated for the up_TrainRubyonRails project.
 
 **Prerequisites**
@@ -82,8 +88,3 @@ File references:
 ```bash
 bundle exec rubocop
 ```
-**Image for Rubucop**
-
-[![Ruby Style Guide](https://img.shields.io/badge/code_style-rubocop-brightgreen.svg)](https://github.com/rubocop/rubocop)
-
-[![Ruby Style Guide](https://img.shields.io/badge/code_style-community-brightgreen.svg)](https://rubystyle.guide)
