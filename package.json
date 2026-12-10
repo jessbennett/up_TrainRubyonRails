@@ -1,0 +1,12 @@
+{
+    "name": "up_train_ruby_on_rails",
+    "version": "1.0.0",
+    "description": "Ruby on Rails training app",
+    "main": "index.js",
+    "scripts": {
+        "test": "node --test"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
