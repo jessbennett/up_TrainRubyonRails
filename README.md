@@ -18,6 +18,16 @@ A Rails application scaffold generated for the up_TrainRubyonRails project.
 - PostgreSQL 12+ (server running locally or reachable remotely)
 - Node (for JavaScript tooling) and a JS package manager (npm/yarn) if you use frontend tooling
 
+**Quick setup (NPM)**
+
+```bash
+node demo.js
+```
+
+```bash
+npm test
+```
+
 **Quick setup (development)**
 
 Run these commands from the project root:
