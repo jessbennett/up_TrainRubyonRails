@@ -68,4 +68,4 @@ group :development, :test do
   gem "rubocop-performance", require: false
   gem "rubocop-minitest", require: false # your repo uses a test/ directory
 end
-gem "ruby_llm", "~> 2.2"
+gem "ruby_llm", "~> 2.3"
